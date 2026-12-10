@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# SQL Server backup / data files
+*.bak
+*.mdf
+*.ldf
+
+# Others
+Thumbs.db
+.DS_Store
+*.log

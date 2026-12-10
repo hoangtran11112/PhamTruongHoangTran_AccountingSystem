@@ -1,0 +1,12 @@
+PIZZAPOS v2 - HƯỚNG DẪN
+
+1) CSDL: chạy lần lượt (nếu chưa chạy) script tạo 16 bảng -> 02_BoSung_KLTN.sql -> 03_BaoCao_RDLC.sql
+   -> đoạn SQL "Nhà cung cấp - Nguyên liệu - Định mức" (4 khối) mà Claude đã gửi trong khung chat.
+2) Mở PizzaPOS.slnx (hoặc PizzaPOS.csproj) bằng Visual Studio 2022 -> F5. Nếu thấy lỗi thiếu gói: chuột phải Solution -> Restore NuGet Packages.
+3) Chuỗi kết nối: Core.cs -> Db.ConnStr.
+4) Thông tin đơn vị in trên hóa đơn / sổ sách: Rdlc.cs -> lớp Company (Name, Address, TaxCode).
+5) Menu mới "Kho nguyên liệu" (ADMIN, GIAMSAT được sửa; KETOAN chỉ xem):
+   - Tồn kho NVL: cảnh báo hết/sắp hết, nhập kho, kiểm kê, thêm/sửa NVL.
+   - Định mức món ăn: sửa lượng nguyên liệu cho 1 phần, xem chi phí, tỷ lệ giá vốn, số phần làm tối đa.
+   - Nhà cung cấp, Phiếu nhập kho, Thẻ kho (mọi biến động có truy vết).
+6) Bán hàng: mỗi lần bán tự trừ tồn món + trừ nguyên liệu theo định mức; hủy hóa đơn tự hoàn kho nguyên liệu.
